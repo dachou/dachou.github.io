@@ -3,6 +3,11 @@
   utl: https://dachou.github.io/2018/09/28/cloud-service-models.html
   views: 7908
 
+- date: 07 Nov 2026
+  title: The AI-Native Enterprise: When Organizations Become Software
+  url: https://dachou.github.io/2026/11/07/the-ai-native-enterprise.html
+  views: 140
+
 - date: 15 OCT 2018
   title: Event-Driven Serverless Architectures
   utl: https://dachou.github.io/2018/10/15/event-driven-serverless.html
@@ -32,11 +37,6 @@
   title: Cloud Computing and the Microsoft Platform
   url: https://dachou.github.io/2009/01/13/cloud-computing-and-microsoft-platform.html
   views: 21360
-
-- date: 01 Dec 2007
-  title: Describing Web Platform Stack
-  url: https://dachou.github.io/2007/12/01/describing-web-platform-stack.html
-  views: 17389
 
 - date: 23 Jan 2011
   title: Designing for Cloud-Optimized Architecture
