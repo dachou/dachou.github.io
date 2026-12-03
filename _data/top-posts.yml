@@ -1,6 +1,6 @@
 - date: "28 Sep 2018"
   title: "Cloud Service Models (IaaS, PaaS, SaaS) Diagram"
-  utl: "https://dachou.github.io/2018/09/28/cloud-service-models.html"
+  url: "https://dachou.github.io/2018/09/28/cloud-service-models.html"
   views: "7908"
 
 - date: "07 Nov 2026"
@@ -10,12 +10,12 @@
 
 - date: "15 Oct 2018"
   title: "Event-Driven Serverless Architectures"
-  utl: "https://dachou.github.io/2018/10/15/event-driven-serverless.html"
+  url: "https://dachou.github.io/2018/10/15/event-driven-serverless.html"
   views: "126"
 
 - date: "07 Nov 2018"
   title: "Implementing a Serverless Architecture"
-  utl: "https://dachou.github.io/2018/11/07/implementing-serverless-architecture.html"
+  url: "https://dachou.github.io/2018/11/07/implementing-serverless-architecture.html"
   views: "96"
 
 - date: "10 Nov 2008"
