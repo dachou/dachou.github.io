@@ -28,7 +28,7 @@ google_analytics: UA-124853502-1
 
 # Build settings
 markdown: kramdown
-remote_theme: jekyll/minima
+theme: minima
 plugins:
   - jekyll-feed
 
